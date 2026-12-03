@@ -48,6 +48,7 @@ My background in Psychology and Sociology has also shaped how I approach data, g
 - Data Confidentiality & GDPR Compliance
 - Communication & Interpersonal Skills
 - Organisation & Time Management
+- Leadership & Mentoring 
 
 ## 📂 Featured Projects
 
