@@ -10,11 +10,9 @@ My background in Psychology and Sociology has also shaped how I approach data, g
 
 - **Research Experience:** Nearly two years of Assistant Research experience, working with qualitative/quantitative data, research methodologies and data interpretation.
 - **Applied Research & Analysis:** Contributed to a national Housing First evaluation, applying thematic analysis to qualitative data across four regions to identify recurring themes, explore regional differences and generate insights into service outcomes.
-- **Psychology & Sociology:** Understanding of human behaviour, social patterns and wider societal issues.
 - **Problem-Solving:** Identified barriers to client engagement and developed an improvement that was adopted across my team.
-- **Communication:** Skilled in communicating complex information clearly to diverse audiences, including management, service users and individuals with limited English proficiency, adapting my approach to ensure understanding and accessibility.
+- **Communication:** Skilled in communicating complex information clearly to diverse audiences, including management & service users, adapting my approach to ensure understanding and accessibility.
 - **Data Protection:** Experience handling sensitive information in line with GDPR requirements.
-- **Leadership & Mentoring:** Support and mentor new employees during onboarding, helping them settle into their roles, understand processes and build confidence within the team.
 
 ## 🛠️ Skills & Tools
 
@@ -51,13 +49,13 @@ My background in Psychology and Sociology has also shaped how I approach data, g
 |---|---|---|
 | [**Mapping the Crisis: Suicide Mortality in Ireland & the EU**](https://github.com/NibnabCodes/pfda_project) | Analysis of national, county-level and EU suicide mortality trends by age, sex and region, with clear visualisations. | Python, pandas, matplotlib, Jupyter |
 | [**Conference Management System**](https://github.com/NibnabCodes/Applied_Databases_Project) | Command-line app combining MySQL and Neo4j to manage attendees, sessions and connections, with a recommendation engine. | Python, MySQL, Neo4j |
-| [**GameVault**](https://github.com/NibnabCodes/WSAA-Project) | Full-stack web app with a REST API, built on the RAWG games API, with full CRUD across three database tables. | Python, Flask, MySQL, JavaScript, HTML, CSS, JavaScript |
+| [**GameVault**](https://github.com/NibnabCodes/WSAA-Project) | Full-stack web app with a REST API, built on the RAWG games API, with full CRUD across three database tables. | Python, Flask, MySQL, JavaScript, HTML, CSS |
 
 ## 🎯 Current Focus
 
 - 🎓 Completing my studies in Data Analytics at Atlantic Technological University (ATU).
 - 💻 Developing my programming, data management and visualisation skills through academic study and hands-on projects.
-- ✈️ Exploring aviation data through projects involving airport performance, flight patterns and data-driven insights.
+- ✈️ Exploring aviation and transport analytics, with an interest in analysing airport performance, flight patterns and operational trends to identify insights and opportunities for improvement.
 - 🧠 Developing my understanding of neural networks and machine learning, exploring how predictive models can be applied to real-world datasets.
 - 📊 Building projects that combine data analysis, research and visualisation to investigate real-world problems.
 - 🚀 Working towards a career in data analytics, bringing together my technical knowledge, research experience and professional background.
@@ -65,7 +63,6 @@ My background in Psychology and Sociology has also shaped how I approach data, g
 ## 📫 Get in Touch
 
 - 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/niamh-hogan-data/)
-- ✉️ **Email:** [hniamhh1995@gmail.com](mailto:hniamhh1995@gmail.com)
 
 <!--
 **NibnabCodes/NibnabCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
