@@ -9,8 +9,9 @@ My background in Psychology and Sociology has also shaped how I approach data, g
 ## 🚀 Interests
 - **Aviation:** applying data analytics in the aviation industry
 - **Artificial intelligence & machine learning:** building and understanding models that turn data into useful insight
-- **Public health, with a focus on suicide prevention:** using data to better understand risk and support evidence-based prevention
-- **Anti-money laundering (AML) & financial crime:** using data to assess risk and identify unusual patterns
+- **Cyberpsychology & online safety:** using data and AI to help protect children and young people from online harms like cyberbullying
+- **Public health & healthcare, with a focus on suicide prevention:** using data to better understand risk and support evidence-based prevention
+- **Anti-money laundering (AML), fraud & financial crime:** using data to assess risk and identify unusual patterns
 
 ## 🔍 Strengths
 
