@@ -19,12 +19,12 @@ My background in Psychology and Sociology has also shaped how I approach data, g
 ## 🛠️ Skills & Tools
 
 **Programming & Development**
-- Python (Pandas, NumPy, Matplotlib, SciPy..)
-- SQL / MySQL
-- Neo4j
-- Flask & RESTful APIs
-- JavaScript, jQuery, AJAX, HTML & CSS
-- Git, GitHub, Anaconda, VS Code
+- **Languages:** Python, SQL, JavaScript, HTML, CSS
+- **Python Libraries:** Pandas, NumPy, Matplotlib, SciPy
+- **Frameworks & APIs:** Flask, RESTful APIs, jQuery, AJAX
+- **Databases:** MySQL, Neo4j
+- **Operating Systems & Command Line:** Linux, Bash / Shell
+- **Development Tools & Environments:** Git, GitHub, Jupyter Notebook, Anaconda, VS Code, PythonAnywhere
 
 **Research & Data Analysis**
 - SPSS & NVivo
@@ -51,8 +51,7 @@ My background in Psychology and Sociology has also shaped how I approach data, g
 |---|---|---|
 | [**Mapping the Crisis: Suicide Mortality in Ireland & the EU**](https://github.com/NibnabCodes/pfda_project) | Analysis of national, county-level and EU suicide mortality trends by age, sex and region, with clear visualisations. | Python, pandas, matplotlib, Jupyter |
 | [**Conference Management System**](https://github.com/NibnabCodes/Applied_Databases_Project) | Command-line app combining MySQL and Neo4j to manage attendees, sessions and connections, with a recommendation engine. | Python, MySQL, Neo4j |
-| [**GameVault**](https://github.com/NibnabCodes/WSAA-Project) | Full-stack web app with a REST API, built on the RAWG games API, with full CRUD across three database tables. | Python, Flask, MySQL, JavaScript |
-2. README fixes per repo
+| [**GameVault**](https://github.com/NibnabCodes/WSAA-Project) | Full-stack web app with a REST API, built on the RAWG games API, with full CRUD across three database tables. | Python, Flask, MySQL, JavaScript, HTML, CSS, JavaScript |
 
 ## 🎯 Current Focus
 
