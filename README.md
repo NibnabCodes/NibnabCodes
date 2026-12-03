@@ -6,6 +6,12 @@ I have nearly two years of experience as an Assistant Researcher, alongside prof
 
 My background in Psychology and Sociology has also shaped how I approach data, giving me an understanding of human behaviour, social trends and the real-world stories behind the numbers. I aim to combine my understanding of people and society with data analytics to uncover patterns, address complex problems and inform decisions that make a meaningful difference.
 
+## 🚀 Interests
+- **Aviation:** applying data analytics in the aviation industry
+- **Artificial intelligence & machine learning:** building and understanding models that turn data into useful insight
+- **Public health, with a focus on suicide prevention:** using data to better understand risk and support evidence-based prevention
+- **Anti-money laundering (AML) & financial crime:** using data to assess risk and identify unusual patterns
+
 ## 🔍 Strengths
 
 - **Research Experience:** Nearly two years of Assistant Research experience, working with qualitative/quantitative data, research methodologies and data interpretation.
